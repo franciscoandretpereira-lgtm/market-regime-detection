@@ -109,13 +109,30 @@ The project aims to follow rigorous quantitative research practices:
 - Comparison against simple statistical baselines.
 - Documentation of assumptions, limitations and unsuccessful experiments.
 
+
 ## 8. Current Status
 
-**Phase 1 — Data Collection & Exploratory Analysis**
+The project is currently in the **Market Regime Detection phase**.
 
-In progress.
+### Completed
+- Historical SPY data collection and exploratory data analysis.
+- Financial feature engineering, including rolling volatility, downside risk and drawdown measures.
+- GARCH(1,1) modelling with Student-t innovations.
+- AR(1)-GARCH modelling and residual diagnostics.
+- Initial investigation of volatility persistence and model adequacy.
 
-The initial objective is to establish a clean historical dataset and investigate the statistical properties of SPY returns before implementing the volatility and regime detection models.
+### In Progress
+- K-Means market regime identification.
+- Gaussian Mixture Model (GMM) implementation.
+- Model comparison and regime interpretation.
+
+### Planned
+- Hidden Markov Models (HMM).
+- Integration of conditional volatility estimates into regime detection.
+- Regime transition and persistence analysis.
+- Out-of-sample evaluation and robustness testing.
+
+The project is actively being developed, with an emphasis on statistical rigour, reproducibility and practical quantitative research.
 
 ## 9. Disclaimer
 
